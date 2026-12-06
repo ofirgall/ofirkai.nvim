@@ -64,6 +64,7 @@ M.scheme = {
 	tabline_sel_fg = '#78b6e8',
 	-- Plugins colors
 	nvim_cmp_fuzzy_fg = '#34d8f7',
+	nvim_cmp_ghost_text_fg = '#6b6e70', -- darker than comment_fg
 	git_signs_add = '#6a921a',
 	git_signs_change = '#0e72cf',
 
@@ -1165,6 +1166,10 @@ M.hl_groups = function(scheme)
 		},
 		CmpItemMenu = {
 			fg = scheme.comment_fg,
+		},
+		CmpGhostText = {
+			fg = scheme.nvim_cmp_ghost_text_fg,
+			italic = true,
 		},
 		CmpItemKindKeyword = {
 			fg = scheme.light_red,

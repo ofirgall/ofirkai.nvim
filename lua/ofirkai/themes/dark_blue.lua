@@ -44,6 +44,7 @@ M.scheme = {
 	ui_bg = '#131426',
 	ui_title_fg = '#e373cd',
 	tab_visible_fg = '#5c8014',
+	nvim_cmp_ghost_text_fg = '#525a66', -- darker than comment_fg
 
 	vert_split_fg = '#253b52',
 	vert_split_fg_active = '#004f9a',
